@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carrito — Autopartes Mitsubishi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="carrito">
+  <header class="topbar">
+    <div class="left">
+      <button id="hamburger" class="hamburger">☰</button>
+      <div class="brand"><div class="logo">AM</div><div class="brand-text"><div class="title">Autopartes Mitsubishi</div></div></div>
+    </div>
+    <div class="search-wrap">
+      <input id="globalSearch" placeholder="Buscar..." autocomplete="off">
+      <div id="searchDropdown" class="search-dropdown hidden"></div>
+    </div>
+    <nav class="top-actions">
+      <a href="piezas.html" class="btn-link">Catálogo</a>
+      <a href="modelos.html" class="btn-link">Modelos</a>
+    </nav>
+  </header>
+
+  <aside id="offcanvas" class="offcanvas hidden">
+    <button id="closeOff" class="close-off">✕</button>
+    <ul>
+      <li><a href="modelos.html">Modelos</a></li>
+      <li><a href="piezas.html">Piezas</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="factura.html">Generar Factura</a></li>
+    </ul>
+  </aside>
+
+  <main class="container">
+    <h1>Tu Carrito</h1>
+    <div id="cartPageContainer" class="cart-layout">
+      <div id="cartList" class="cart-list"></div>
+      <aside class="cart-summary" id="cartSummaryArea">
+        <div class="card">
+          <div>Subtotal: <span id="cartSubtotal">$0.00</span></div>
+          <div>IVA (16%): <span id="cartTax">$0.00</span></div>
+          <div class="total">Total: <span id="cartTotal">$0.00</span></div>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <button id="clearCartBtn" class="btn-outline">Vaciar carrito</button>
+            <a href="factura.html" class="btn-primary">Generar Factura</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <div style="margin-top:12px"><a href="piezas.html" class="btn-outline">Seguir comprando</a></div>
+  </main>
+
+  <footer class="footer">© 2025 Autopartes Mitsubishi</footer>
+</body>
+</html>

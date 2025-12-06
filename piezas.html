@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo de Piezas — Autopartes Mitsubishi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="piezas">
+  <header class="topbar">
+    <div class="left">
+      <button id="hamburger" class="hamburger">☰</button>
+      <div class="brand"><div class="logo">AM</div><div class="brand-text"><div class="title">Autopartes Mitsubishi</div></div></div>
+    </div>
+    <div class="search-wrap">
+      <input id="globalSearch" placeholder="Buscar pieza, SKU o categoría..." autocomplete="off">
+      <div id="searchDropdown" class="search-dropdown hidden"></div>
+    </div>
+    <nav class="top-actions">
+      <a href="modelos.html" class="btn-link">Modelos</a>
+      <a href="carrito.html" class="btn-link">Carrito <span id="cartBadge" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <aside id="offcanvas" class="offcanvas hidden">
+    <button id="closeOff" class="close-off">✕</button>
+    <ul>
+      <li><a href="modelos.html">Modelos</a></li>
+      <li><a href="piezas.html">Piezas</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="factura.html">Generar Factura</a></li>
+    </ul>
+  </aside>
+
+  <main class="container">
+    <div class="toolbar">
+      <div>
+        <label>Filtrar por modelo:</label>
+        <select id="modelFilter">
+          <option value="all">Todos</option>
+        </select>
+      </div>
+      <div id="resultsInfo" class="muted"></div>
+      <div><a href="javascript:history.back()" class="btn-outline">Regresar</a></div>
+    </div>
+
+    <section id="catalogGrid" class="grid"></section>
+  </main>
+
+  <!-- Modal (productModal is used by app.js) -->
+  <div id="productModal" class="modal hidden">
+    <div class="modal-dialog">
+      <button id="closeModal" class="modal-close">✕</button>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="Imagen producto">
+        <div class="modal-info">
+          <h2 id="modalName"></h2>
+          <p id="modalDesc" class="muted"></p>
+          <p id="modalPrice" class="price"></p>
+          <div class="modal-actions">
+            <button id="modalAdd" class="btn-primary">Agregar al carrito</button>
+            <a id="modalToCatalog" href="piezas.html" class="btn-outline">Ver catálogo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">© 2025 Autopartes Mitsubishi</footer>
+</body>
+</html>

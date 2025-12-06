@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Autopartes Mitsubishi — Inicio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="index">
+  <header class="topbar">
+    <div class="left">
+      <button id="hamburger" class="hamburger" aria-label="Abrir menú">☰</button>
+      <div class="brand">
+        <div class="logo">AM</div>
+        <div class="brand-text">
+          <div class="title">Autopartes Mitsubishi</div>
+          <div class="subtitle">Catálogo profesional</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <input id="globalSearch" placeholder="Buscar pieza, SKU, modelo o categoría..." autocomplete="off" aria-label="Buscar">
+      <div id="searchDropdown" class="search-dropdown hidden" role="listbox"></div>
+    </div>
+
+    <nav class="top-actions">
+      <a href="piezas.html" class="btn-link">Catálogo</a>
+      <a href="carrito.html" class="btn-link">Carrito <span id="cartBadge" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <!-- Off-canvas menu -->
+  <aside id="offcanvas" class="offcanvas hidden" aria-hidden="true">
+    <button id="closeOff" class="close-off" aria-label="Cerrar menú">✕</button>
+    <ul>
+      <li><a href="modelos.html">Modelos</a></li>
+      <li><a href="piezas.html">Piezas</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="factura.html">Generar Factura</a></li>
+    </ul>
+  </aside>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Encuentra autopartes para tu Mitsubishi</h1>
+      <p>250 piezas — 50 por modelo. Diseño moderno, claro y funcional.</p>
+      <div class="hero-cta">
+        <a href="piezas.html" class="btn-primary">Ir al catálogo</a>
+        <a href="modelos.html" class="btn-outline">Ver modelos</a>
+      </div>
+    </section>
+
+    <section class="mini-catalog">
+      <h2>Recomendadas</h2>
+      <div id="miniProducts" class="grid"></div>
+    </section>
+
+    <section class="info">
+      <div class="info-card">
+        <h3>Buscador inteligente</h3>
+        <p>Escribe "pastillas", "Filtro", o un SKU (ej. MOT-LAN-001) y verás sugerencias con imagen.</p>
+      </div>
+      <div class="info-card">
+        <h3>Carrito y factura</h3>
+        <p>Carrito persistente y facturas en PDF o TXT (si no tienes jsPDF).</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal producto -->
+  <div id="productModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button id="closeModal" class="modal-close" aria-label="Cerrar">✕</button>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="Imagen producto">
+        <div class="modal-info">
+          <h2 id="modalName"></h2>
+          <p id="modalDesc" class="muted"></p>
+          <p id="modalPrice" class="price"></p>
+          <div class="modal-actions">
+            <button id="modalAdd" class="btn-primary">Agregar al carrito</button>
+            <a id="modalToCatalog" href="piezas.html" class="btn-outline">Ver catálogo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    © 2025 Autopartes Mitsubishi — Proyecto Kevin Vallejo
+  </footer>
+</body>
+</html>

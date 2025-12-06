@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Factura — Autopartes Mitsubishi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="factura">
+  <header class="topbar">
+    <div class="left"><button id="hamburger" class="hamburger">☰</button><div class="brand"><div class="logo">AM</div></div></div>
+    <div class="search-wrap"><input id="globalSearch" placeholder="Buscar..." autocomplete="off"><div id="searchDropdown" class="search-dropdown hidden"></div></div>
+    <nav class="top-actions"><a href="piezas.html" class="btn-link">Catálogo</a><a href="carrito.html" class="btn-link">Carrito</a></nav>
+  </header>
+
+  <aside id="offcanvas" class="offcanvas hidden">
+    <button id="closeOff" class="close-off">✕</button>
+    <ul>
+      <li><a href="modelos.html">Modelos</a></li>
+      <li><a href="piezas.html">Piezas</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="factura.html">Generar Factura</a></li>
+    </ul>
+  </aside>
+
+  <main class="container">
+    <h1>Generar Factura</h1>
+    <div id="invoicePreview"></div>
+    <div style="margin-top:12px">
+      <button id="generatePDFBtn" class="btn-primary">Descargar PDF</button>
+      <a href="carrito.html" class="btn-outline">Volver al carrito</a>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Autopartes Mitsubishi</footer>
+</body>
+</html>
